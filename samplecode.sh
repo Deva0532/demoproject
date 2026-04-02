@@ -1,1 +1,1 @@
-echo "Welcome of the demo project"
+echo "Welcome of the demo project for DevOps activity 1"
